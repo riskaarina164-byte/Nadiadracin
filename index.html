@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nadia Dracin</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#111;color:#fff;padding:16px 16px 80px}
+h1{font-size:24px;margin:8px 0 4px}
+p{color:#bbb;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:linear-gradient(160deg,#7b2ff7,#f107a3);border-radius:14px;padding:16px;min-height:150px}
+.card b{display:block;font-size:17px;margin-bottom:8px}
+.vip{background:#ffd700;color:#000;font-size:11px;font-weight:bold;padding:3px 7px;border-radius:20px}
+.nav{position:fixed;left:0;right:0;bottom:0;background:#1c1c1c;display:flex;justify-content:space-around;padding:14px 0;font-size:14px}
+</style>
+</head>
+<body>
+<h1>Nadia Dracin</h1>
+<p>Mini App pertamaku, berhasil nempel.</p>
+<div class="grid">
+<div class="card"><span class="vip">VIP</span><b>Drama Contoh 1</b>60 Episode</div>
+<div class="card"><span class="vip">VIP</span><b>Drama Contoh 2</b>52 Episode</div>
+<div class="card"><b>Drama Contoh 3</b>48 Episode</div>
+<div class="card"><b>Drama Contoh 4</b>70 Episode</div>
+</div>
+<div class="nav"><span>Beranda</span><span>Nadia</span><span>Profil</span></div>
+<script>Telegram.WebApp.ready();Telegram.WebApp.expand();</script>
+</body>
+</html>
